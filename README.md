@@ -1,32 +1,29 @@
-# JOKER-53 - Personal Portfolio
+# Kadhiravan E.G — Personal portfolio
 
-This is the personal portfolio and website of Kadhiravan E.G, a developer and Linux enthusiast focusing on building robust security tools, educational platforms, and exploring system internals.
+A static portfolio featuring cloud security infrastructure, DevSecOps projects, Linux tooling, education, and cybersecurity learning.
 
-## Tech Stack
+## Run locally
 
-The project is built using fundamental web technologies for a lightweight, performant, and dependency-free experience:
-- **HTML5**: Semantic structure
-- **CSS3**: Custom styling with a dark/light theme system and modern flex/grid layouts. Extracted to `styles.css`.
-- **Vanilla JavaScript**: Interactive elements like typed text, scrolling effects, and dynamic GitHub API data fetching. Extracted to `script.js`.
-
-## Features
-
-- **Dynamic GitHub Data**: Automatically fetches and updates the repository count from GitHub API.
-- **Projects Showcase**: Highlights flagship systems like FLAMES and Intelligent Compiler.
-- **Interactive Cyber Range**: A built-in mini-game utilizing canvas on the background.
-- **Command Palette**: Quick navigation (Ctrl+K).
-- **Responsive Design**: Mobile-friendly navigation and layout.
-
-## Setup
-
-No build tools or package managers are required. Simply clone the repository and open `index.html` in your browser.
+Open `index.html` in a browser, or serve the directory:
 
 ```bash
-git clone https://github.com/JOKER-53/JOKER-53.github.io.git
-cd JOKER-53.github.io
-# Open index.html in your favorite browser
+python3 -m http.server 8000
 ```
 
-## License
+Visit http://localhost:8000. No build step is needed. GitHub Pages serves the files directly.
 
-This project is licensed under the MIT License.
+## Files
+
+- `index.html`: portfolio content, project links, and semantic page structure.
+- `styles.css`: blue and slate design system, responsive layouts, print styles, and reduced-motion support.
+- `script.js`: accessible mobile menu, clipboard feedback, and footer year.
+
+The site uses DM Sans, Barlow Condensed, and IBM Plex Mono through Google Fonts, with local system fallbacks. The security diagram is inline SVG. The contact form posts to the existing Formspree endpoint; test delivery separately before relying on it.
+
+## Content maintenance
+
+Update project details, profile URLs, milestones, and contact information in `index.html`. Profile statistics are static values supplied in the portfolio and should be refreshed when needed. A résumé download can be added when the actual PDF is available; the previous missing-file links were removed.
+
+## Verification
+
+The redesign was checked in Chromium at 320, 390, 768, 1024, and 1440 pixels for horizontal overflow, valid section links, and JavaScript errors. Mobile menu opening, Escape dismissal, and closing after navigation were also checked. No contact messages were submitted during verification.
