@@ -15,10 +15,10 @@ Visit http://localhost:8000. No build step is needed. GitHub Pages serves the fi
 ## Files
 
 - `index.html`: portfolio content, project links, and semantic page structure.
-- `styles.css`: brutalist black, paper, orange, and yellow design system, responsive layouts, print styles, and reduced-motion support.
+- `styles.css`: brutalist black and paper design system with orange concentrated in the project index, responsive layouts, print styles, and reduced-motion support.
 - `script.js`: accessible mobile menu, clipboard feedback, and footer year.
 
-The site uses DM Sans and Barlow Condensed through Google Fonts, with system fallbacks. The hero features a terminal-style index linking to the featured projects. The contact form posts to the existing Formspree endpoint; test delivery separately before relying on it.
+The site uses DM Sans and Barlow Condensed through Google Fonts, with system fallbacks. The hero features a project index linking to the featured projects. The contact form posts to the existing Formspree endpoint; test delivery separately before relying on it.
 
 ## Content maintenance
 
