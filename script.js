@@ -39,3 +39,40 @@ document.querySelectorAll('[data-copy]').forEach(button => {
     }
   });
 });
+
+const contactForm = document.getElementById('contact-form');
+if (contactForm) {
+  contactForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!contactForm.reportValidity()) return;
+    const button = contactForm.querySelector('[type="submit"]');
+    const status = document.getElementById('form-status');
+    button.disabled = true;
+    button.textContent = 'Sending…';
+    status.textContent = 'Sending your message';
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch(contactForm.action, {
+        method: 'POST',
+        body: new FormData(contactForm),
+        headers: { Accept: 'application/json' },
+        signal: controller.signal,
+      });
+      if (!response.ok) throw new Error('Message not accepted');
+      contactForm.reset();
+      status.textContent = 'Your message was accepted. Thank you for getting in touch.';
+    } catch {
+      status.replaceChildren(document.createTextNode('Your message could not be sent. Your text is still here. '));
+      const email = document.createElement('a');
+      email.href = 'mailto:kadhiravanegk@gmail.com';
+      email.textContent = 'Send an email directly';
+      status.append(email);
+    } finally {
+      clearTimeout(timeout);
+      button.disabled = false;
+      button.textContent = 'Send message';
+      status.focus();
+    }
+  });
+}
