@@ -15,10 +15,10 @@ Visit http://localhost:8000. No build step is needed. GitHub Pages serves the fi
 ## Files
 
 - `index.html`: portfolio content, project links, and semantic page structure.
-- `styles.css`: blue and slate design system, responsive layouts, print styles, and reduced-motion support.
+- `styles.css`: brutalist black, paper, orange, and yellow design system, responsive layouts, print styles, and reduced-motion support.
 - `script.js`: accessible mobile menu, clipboard feedback, and footer year.
 
-The site uses DM Sans, Barlow Condensed, and IBM Plex Mono through Google Fonts, with local system fallbacks. The security diagram is inline SVG. The contact form posts to the existing Formspree endpoint; test delivery separately before relying on it.
+The site uses DM Sans and Barlow Condensed through Google Fonts, with system fallbacks. The hero features a terminal-style index linking to the featured projects. The contact form posts to the existing Formspree endpoint; test delivery separately before relying on it.
 
 ## Content maintenance
 
@@ -26,4 +26,4 @@ Update project details, profile URLs, milestones, and contact information in `in
 
 ## Verification
 
-The redesign was checked in Chromium at 320, 390, 768, 1024, and 1440 pixels for horizontal overflow, valid section links, and JavaScript errors. Mobile menu opening, Escape dismissal, and closing after navigation were also checked. No contact messages were submitted during verification.
+The redesign was checked in Chromium at 320, 390, 768, 1024, and 1440 pixels for horizontal overflow, valid section links, and JavaScript errors. Mobile menu opening, Escape dismissal, closing after navigation, clipboard success and failure feedback, and reduced-motion behavior were also checked. No contact messages were submitted during verification.
